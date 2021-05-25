@@ -2,12 +2,22 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web Next (soon to be released staging)
+## Builder with NetLogo Web Next (staging)
 
-- Updates to using the 0.14.0 NetTango core release.
+- Updates to using the 0.14.3 NetTango core release.
 - Better handle NetTango project errors on load that also cause NetLogo code errors at the same time.
+- Added a NetTango models library, available from the *Files* menu.
+- NetTango models will now automatically recompile their NetLogo code whenever block chains are updated.  The recompile button is now only needed when errors occur in the NetTango blocks code when a model is loaded.
+- Added `observer` as one of the default tags, in addition to turtles, patches, links, and breeds.
 
-## NetTango 0.14.0 (soon to be released staging)
+## NetTango 0.14.3 (staging)
+
+- Added a `none-of` tags option for allowed tags properties.  It includes a `tags` array of strings that will not be allowed to be dropped on a chain/clause.
+- Added a number input box to range attributes, so they can be directly type in instead of only using the slider.
+
+Note that version 0.14.1 was improperly released, so it is published as 0.14.2.  It included refactors and bugfixes only.
+
+## NetTango 0.14.0
 
 I switched to using the Zod library for validation and parsing of JSON data instead of the bespoke serialziation code we had.  This gives us a better strongly-typed basis for working with NetTango project data.  I made the split between block definitions and block instances more deliberate and clearer.  I also better differentiated between the NetTango project data and the NetTango UI components that render that data.
 
