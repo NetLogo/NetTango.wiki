@@ -4,13 +4,34 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 
 ## Builder with NetLogo Web Next (staging)
 
-- Updates to using the 0.14.3 NetTango core release.
+- Updates to the 0.14.7 NetTango core release.
+- Automatically recompile the NetLogo model when the NetTango blocks change.
+- Let the NetLogo code tab comment/uncomment hotkey work in NetTango Web as it does in NetLogo.
+- Updates to the Wolves and Sheep sample project to use the new default styles and expressions from NetTango core.
 - Better handle NetTango project errors on load that also cause NetLogo code errors at the same time.
 - Added a NetTango models library, available from the *Files* menu.
 - NetTango models will now automatically recompile their NetLogo code whenever block chains are updated.  The recompile button is now only needed when errors occur in the NetTango blocks code when a model is loaded.
 - Added `observer` as one of the default tags, in addition to turtles, patches, links, and breeds.
 
-## NetTango 0.14.3 (staging)
+## NetTango 0.14.7 (staging)
+
+- Properly use chosen border colors on block instances inside clauses.
+
+## NetTango 0.14.6
+
+- Switch to more accessible default colors for blocks.
+- Maintain a list of default expressions internally so they don't have to be provided with the workspace.
+
+## NetTango 0.14.5
+
+Internal changes only.
+
+## NetTango 0.14.4
+
+- The escape key can banish the attribute dialogs.
+- Expression values can be properly reset.
+
+## NetTango 0.14.3
 
 - Added a `none-of` tags option for allowed tags properties.  It includes a `tags` array of strings that will not be allowed to be dropped on a chain/clause.
 - Added a number input box to range attributes, so they can be directly type in instead of only using the slider.
