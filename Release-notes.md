@@ -2,7 +2,7 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web Next (staging)
+## Builder with NetLogo Web Next (production)
 
 - Updates to the 0.14.7 NetTango core release.
 - Automatically recompile the NetLogo model when the NetTango blocks change.
@@ -13,7 +13,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - NetTango models will now automatically recompile their NetLogo code whenever block chains are updated.  The recompile button is now only needed when errors occur in the NetTango blocks code when a model is loaded.
 - Added `observer` as one of the default tags, in addition to turtles, patches, links, and breeds.
 
-## NetTango 0.14.7 (staging)
+## NetTango 0.14.7 (production)
 
 - Properly use chosen border colors on block instances inside clauses.
 
@@ -72,7 +72,7 @@ API changes:
 - The `NetTango.formatAttributeValue()` method signature has changed, it now takes in the block definition and instance IDs as well as a boolean `isProperty` value that indicates if an attribute is a parameter or a property on a block.
 - A `NetTango.hasWorkspace()` method has been added that takes in the container ID of a workspace and returns `true` if the workspace exists or `false` otherwise.
 
-## Builder with NetLogo Web 2.9.0 release (production)
+## Builder with NetLogo Web 2.9.0 release
 
 - Centralize error reporting, properly report on a few more errors.
 
@@ -81,7 +81,7 @@ API changes:
 - Put duplicated blocks in the same workspace after the original in the menu.
 - Changes to support the TypeScript conversion.
 
-## NetTango 0.13.5 (production)
+## NetTango 0.13.5
 
 - Take menu scroll into account for menu block drag start.
 - Use the precision of the step size when calculating values for number attributes.
