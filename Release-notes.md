@@ -2,7 +2,20 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web Next (production)
+## Builder with NetLogo Web 2.9.6 (production)
+
+- Fix bug in the Tortoise compiler that caused blocks using extension commands to fail to recompile properly.
+
+## Builder with NetLogo Web 2.9.5
+
+- Updates to the 0.14.8 NetTango core release.
+
+## NetTango 0.14.8 (production)
+
+- Remove empty chains on initialization when a block definition and its instances were removed from a project. 
+- Hide the scroll bar overflow in the menu for the rounded corners.
+
+## Builder with NetLogo Web 2.9.4
 
 - Updates to the 0.14.7 NetTango core release.
 - Automatically recompile the NetLogo model when the NetTango blocks change.
@@ -13,7 +26,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - NetTango models will now automatically recompile their NetLogo code whenever block chains are updated.  The recompile button is now only needed when errors occur in the NetTango blocks code when a model is loaded.
 - Added `observer` as one of the default tags, in addition to turtles, patches, links, and breeds.
 
-## NetTango 0.14.7 (production)
+## NetTango 0.14.7
 
 - Properly use chosen border colors on block instances inside clauses.
 
