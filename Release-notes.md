@@ -2,6 +2,15 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
+## Builder with NetLogo Web Next (staging)
+
+- Fix issue with loading the NetTango Web projects library when running outside of netlogoweb.org.
+
+## NetTango 0.14.9 (not quite in staging)
+
+- Bugfix: Handle null version fields as "version 0".
+- Compatibility: Add some version 1 conversions for starter blocks being required and pre-quoted select option values being `never-quote`.
+
 ## Builder with NetLogo Web 2.9.6 (production)
 
 - Fix bug in the Tortoise compiler that caused blocks using extension commands to fail to recompile properly.
