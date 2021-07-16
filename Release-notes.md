@@ -17,11 +17,11 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - Bugfix: Handle null version fields as "version 0".
 - Compatibility: Add some version 1 conversions for starter blocks being required and pre-quoted select option values being `never-quote`.
 
-## Builder with NetLogo Web 2.9.6 (production)
+## Builder with NetLogo Web 2.9.5 (production)
 
 - Fix bug in the Tortoise compiler that caused blocks using extension commands to fail to recompile properly.
 
-## Builder with NetLogo Web 2.9.5
+## Builder with NetLogo Web 2.9.4
 
 - Updates to the 0.14.8 NetTango core release.
 
@@ -30,7 +30,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - Remove empty chains on initialization when a block definition and its instances were removed from a project. 
 - Hide the scroll bar overflow in the menu for the rounded corners.
 
-## Builder with NetLogo Web 2.9.4
+## Builder with NetLogo Web 2.9.3
 
 - Updates to the 0.14.7 NetTango core release.
 - Automatically recompile the NetLogo model when the NetTango blocks change.
