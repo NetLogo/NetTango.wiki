@@ -2,7 +2,7 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web Next (staging)
+## Builder with NetLogo Web 2.9.6 (production)
 
 - Fix issue with loading the NetTango Web projects library when running outside of netlogoweb.org.
 - Change default NetTango project to display side-by-side with NetLogo and have some default NetLogo code.
@@ -12,7 +12,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - When creating or editing blocks with tag restrictions, sample blocks with those tags will be added to the preview.
 - The block preview will always stay in view in the block edit form.
 
-## NetTango 0.14.9 (staging)
+## NetTango 0.14.9 (production)
 
 - Bugfix: Handle null version fields as "version 0".
 - Compatibility: Add some version 1 conversions for starter blocks being required and pre-quoted select option values being `never-quote`.
