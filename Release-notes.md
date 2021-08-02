@@ -2,7 +2,27 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web 2.9.6 (production)
+## Builder with NetLogo Web Next (staging)
+
+- No longer use the NetLogo model recompile overlay when NetLogo code fails to compile.  It's no longer needed with other changes to NetTango Web.
+
+## NetTango 0.14.11 (staging)
+
+- The block menu items can be re-ordered by drag and drop.
+- Add options parameter to the restore method, and a parameter to disable block drag and drop re-ordering.
+- Rename `BlockChangedEvent` to `BlockInstanceEvent`.
+
+## NetTango 0.14.10
+
+- Internal refactoring only.
+
+## Builder with NetLogo Web 2.9.7 (production)
+
+- Fix spacing on submenu items in the workspace menus.
+- The block edit form preview will now properly reset when changes to the block are made.
+- Rework how NetTango Web starts up to work with Safari.
+
+## Builder with NetLogo Web 2.9.6
 
 - Fix issue with loading the NetTango Web projects library when running outside of netlogoweb.org.
 - Change default NetTango project to display side-by-side with NetLogo and have some default NetLogo code.
