@@ -2,11 +2,31 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web Next (staging)
+## Builder with NetLogo Web 2.9.8 (production)
 
 - No longer use the NetLogo model recompile overlay when NetLogo code fails to compile.  It's no longer needed with other changes to NetTango Web.
+- Support NetTango 0.15.0 to 0.15.3 features, creation and editing of block menu groups and setting code tip options.
+- Update the official NetTango Web tutorial link to the new location.
 
-## NetTango 0.14.11 (staging)
+## NetTango 0.15.3 (production)
+
+- Do not start drag events when clicking on an attribute value.
+
+## NetTango 0.15.2
+
+- Add option to disable block code tips.
+
+## NetTango 0.15.1
+
+- Raise events on menu group clicks.
+
+## NetTango 0.15.0
+
+- Add menu groups that contain all blocks with the configured tags.
+- Block code tips now show using right-click or long press on the title.
+- Keep block menu vertical scroll offset when changes are made
+
+## NetTango 0.14.11
 
 - The block menu items can be re-ordered by drag and drop.
 - Add options parameter to the restore method, and a parameter to disable block drag and drop re-ordering.
@@ -16,7 +36,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 
 - Internal refactoring only.
 
-## Builder with NetLogo Web 2.9.7 (production)
+## Builder with NetLogo Web 2.9.7
 
 - Fix spacing on submenu items in the workspace menus.
 - The block edit form preview will now properly reset when changes to the block are made.
@@ -32,7 +52,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - When creating or editing blocks with tag restrictions, sample blocks with those tags will be added to the preview.
 - The block preview will always stay in view in the block edit form.
 
-## NetTango 0.14.9 (production)
+## NetTango 0.14.9
 
 - Bugfix: Handle null version fields as "version 0".
 - Compatibility: Add some version 1 conversions for starter blocks being required and pre-quoted select option values being `never-quote`.
@@ -47,7 +67,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 
 ## NetTango 0.14.8
 
-- Remove empty chains on initialization when a block definition and its instances were removed from a project. 
+- Remove empty chains on initialization when a block definition and its instances were removed from a project.
 - Hide the scroll bar overflow in the menu for the rounded corners.
 
 ## Builder with NetLogo Web 2.9.3
