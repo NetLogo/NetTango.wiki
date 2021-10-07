@@ -2,13 +2,40 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web 2.9.8 (production)
+## Builder with NetLogo Web 2.9.10 (production)
+
+- Fix typo in the export project JSON quick help.
+- Support for variables and code format defaults.
+
+## NetTango 0.16.1 (production)
+
+- Code format defaults for NetLogo code like procedure `end` and control statements `[` and `]` are no longer provided by NetTango core, they are set by the builder.  Existing projects will be auto-updated to have the defaults set.  This way they can be more easily changed, especially to be blank.
+
+## NetTango 0.16.0
+
+- Clicking a menu group header can collapse or show the blocks.
+- Variables are loaded and displayed in expression attributes, filtered by tags.
+
+## NetTango 0.15.5
+
+- Don't create extranseous dialog HTML elements.
+- Make sure new chains obey code tip settings.
+
+## Builder with NetLogo Web 2.9.9
+
+- Includes drag tolerance change.
+
+## NetTango 0.15.4
+
+- Reduce tolerance for drag start when clicking block instances.
+
+## Builder with NetLogo Web 2.9.8
 
 - No longer use the NetLogo model recompile overlay when NetLogo code fails to compile.  It's no longer needed with other changes to NetTango Web.
 - Support NetTango 0.15.0 to 0.15.3 features, creation and editing of block menu groups and setting code tip options.
 - Update the official NetTango Web tutorial link to the new location.
 
-## NetTango 0.15.3 (production)
+## NetTango 0.15.3
 
 - Do not start drag events when clicking on an attribute value.
 
