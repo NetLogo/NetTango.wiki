@@ -2,12 +2,27 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web 2.9.10 (production)
+## Builder with NetLogo Web 2.9.11 (production)
+
+## NetTango 0.16.4
+
+- Show code tips for menu blocks in play mode
+- Use NetLogo syntax highlighting for code tips
+
+## NetTango 0.16.3
+
+- Add quote settings to attributes
+
+## NetTango 0.16.2
+
+- Wrap text in code tip pop-ups
+
+## Builder with NetLogo Web 2.9.10
 
 - Fix typo in the export project JSON quick help.
 - Support for variables and code format defaults.
 
-## NetTango 0.16.1 (production)
+## NetTango 0.16.1
 
 - Code format defaults for NetLogo code like procedure `end` and control statements `[` and `]` are no longer provided by NetTango core, they are set by the builder.  Existing projects will be auto-updated to have the defaults set.  This way they can be more easily changed, especially to be blank.
 
