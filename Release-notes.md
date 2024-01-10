@@ -8,7 +8,7 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 - Changes to block definitions could cause erroneous errors to occur.
 - Fix the display of the view widget border.
 
-## NetTango 0.16.5 (production)
+## NetTango 0.16.5 (production) - Designated 1.0.2 for reporting and future releases
 
 - Better support for right-to-left languages
 - Fix bug with NetLogo view border display
