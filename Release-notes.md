@@ -10,6 +10,8 @@ Updates to NetTango core library and the NetTango Builder are published to [the 
 
 - NetLogo 7 compatibility.
 
+(Note:  A version 1.1 was listed as released in official CCL docs, but I think it was supposed to be 1.0.1 based on the timing (September 2022).  Instead of causing any confusion, we skipped 1.1 and went to 1.2.0 for the next release)
+
 ## Builder with NetLogo Web 2.10.7 (1.0.4)
 
 - Small bug fixes.
