@@ -2,11 +2,11 @@ The NetTango core library is published to the npm directory.  It's primary user-
 
 Updates to NetTango core library and the NetTango Builder are published to [the NetLogo Web staging site](https://staging.netlogoweb.org/nettango-builder) for testing before release.  If a production NetLogo Web release hasn't gone out with a new NetTango feature, you may still be able to use it (and test it) in the staging site.
 
-## Builder with NetLogo Web 2.12.8 (1.1.1, production)
+## Builder with NetLogo Web 2.12.8 (1.2.1, production)
 
 - Small bug fixes from NetLogo 7 changes.
 
-## Builder with NetLogo Web 2.12.0 (1.1.0, production)
+## Builder with NetLogo Web 2.12.0 (1.2.0, production)
 
 - NetLogo 7 compatibility.
 
